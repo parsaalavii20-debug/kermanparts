@@ -63,575 +63,614 @@ window.products = {
     data:{
 
         skp:[
-          {
+       {
     code:"990010",
-    category:"سنسور دریچه گاز",
+    category:"سنسور",
     title:"سنسور دریچه گاز شاخکدارEF7",
     info:"مناسب پژو سمند,سورن,دنا,",
-    price:1598000,
-    image:"images/products/sensor-1.png"
+    price:1648800,
+    image:"images/products/sensor-1.png",
+    brand:"skp"
 },
 
 {
     code:"990021",
-    category:"سنسور دریچه گاز",
+    category:"سنسور",
     title:"سنسور دریچه گاز طرح زیمنس شاخکدار",
     info:"مناسب پژو 405,پارس,سمند,پراید",
-    price:1552000,
-    image:"images/products/sensor-2.png"
+    price:1598800,
+    image:"images/products/sensor-2.png",
+    brand:"skp"
 },
 
 {
     code:"990022",
-    category:"سنسور دریچه گاز",
+    category:"سنسور",
     title:"سنسور دریچه گاز طرح زیمنس جدید",
     info:"مناسب پژو 405,پارس,سمند",
-    price:1552000,
-    image:"images/products/sensor-3.png"
+    price:1598800,
+    image:"images/products/sensor-3.png",
+    brand:"skp"
 },
 
 {
     code:"990023",
-    category:"سنسور دریچه گاز",
+    category:"سنسور",
     title:"سنسور دریچه گاز ساژم پژو",
     info:"مناسب پژو 405,پارس,سمند",
-    price:1552000,
-    image:"images/products/sensor-4.png"
+    price:1598800,
+    image:"images/products/sensor-4.png",
+    brand:"skp"
 },
 
 {
     code:"990024",
-    category:"سنسور دریچه گاز",
+    category:"سنسور",
     title:"سنسور دریچه گاز SSAT",
     info:"مناسب پژو 405,پارس,سمند",
-    price:1552000,
-    image:"images/products/sensor-5.png"
+    price:1598800,
+    image:"images/products/sensor-5.png",
+    brand:"skp"
 },
 
 {
     code:"990028",
-    category:"سنسور دریچه گاز",
+    category:"سنسور",
     title:"سنسور دریچه گاز ساژم",
     info:"مناسب پراید,پیکان",
-    price:1552000,
-    image:"images/products/sensor-6.png"
+    price:1598800,
+    image:"images/products/sensor-6.png",
+    brand:"skp"
 },
 
 {
     code:"990030",
-    category:"سنسور دریچه گاز",
+    category:"سنسور",
     title:"سنسور دریچه گاز طرح زیمنس قدیم",
     info:"مناسب پژو 405,پراید,زانتیا,روآ,",
-    price:1552000,
-    image:"images/products/sensor-7.png"
+    price:1598800,
+    image:"images/products/sensor-7.png",
+    brand:"skp"
 },
 
 {
     code:"990032",
-    category:"سنسور دریچه گاز",
+    category:"سنسور",
     title:"سنسور دریچه گاز طرح زیمنس نیسان",
     info:"مناسب نیسان وانت",
-    price:1552000,
-    image:"images/products/sensor-8.png"
+    price:1598800,
+    image:"images/products/sensor-8.png",
+    brand:"skp"
 },
 
 {
     code:"990033",
-    category:"سنسور دریچه گاز",
+    category:"سنسور",
     title:"سنسور دریچه گاز پشت فلزی طرح بوش",
     info:"مناسب پژو206",
-    price:2173000,
-    image:"images/products/sensor-9.png"
+    price:2218800,
+    image:"images/products/sensor-9.png",
+    brand:"skp"
 },
 
 {
     code:"990036",
-    category:"سنسور دریچه گاز",
+    category:"سنسور",
     title:"سنسور دریچه گاز طرح فلش",
     info:"مناسب پراید,پیکان,وانت",
-    price:1552000,
-    image:"images/products/sensor-10.png"
-},
-{
-    code:"990050",
-    category:"سنسور دریچه گاز",
-    title:"سنسور دریچه گاز طرح زیمنس ",
-    info:"مناسب تیبا,پراید,کوییک,ساینا,رانا",
-    price:1552000,
-    image:"images/products/sensor-11.png"
-},
-{
-    code:"990001",
-    category:"سنسور مپ",
-    title:"سنسور تی مپ دو اورینگ",
-    info:"مناسب پژو405,پارس,سمند",
-    price:1667000,
-    image:"images/products/sensor-12.png"
-},
-{
-    code:"990003",
-    category:"سنسور مپ",
-    title:"سنسور تی مپ206",
-    info:"مناسب 206,207",
-    price:1713000,
-    image:"images/products/sensor-13.png"
-},
-{
-    code:"990005",
-    category:"سنسور مپ",
-    title:"سنسور تی مپ خرگوشی",
-    info:"مناسب 405,پارس,سمند",
-    price:1667000,
-    image:"images/products/sensor-14.png"
-},
-{
-    code:"990007",
-    category:"سنسور مپ",
-    title:"سنسور تی مپ ساژم",
-    info:"مناسب پراید,نیسان زامیاد بوش,سمند طرحEF7",
-    price:1667000,
-    image:"images/products/sensor-15.png"
-},
-{
-    code:"990009",
-    category:"سنسور مپ",
-    title:"سنسور تی مپ زیمنس",
-    info:"مناسب پراید,نیسان زامیاد بوش,سمند طرحEF7",
-    price:1667000,
-    image:"images/products/sensor-16.png"
-},
-{
-    code:"990016",
-    category:"سنسور دور موتور",
-    title:"سنسور دور موتور سیم دار",
-    info:"مناسب 206,207,رانا",
-    price:1368000,
-    image:"images/products/sensor-17.png"
-},
-{
-    code:"990017",
-    category:"سنسور دور موتور",
-    title:"سنسور دور موتور زیمنس",
-    info:"مناسب 405,پژوپارس,سمند,پراید,تیبا ساینا کوییک پیکان وانت روآ",
-    price:839000,
-    image:"images/products/sensor-18.png"
-},
-{
-    code:"990018",
-    category:"سنسور دور موتور",
-    title:"سنسور دور موتور206",
-    info:"مناسب 206تیپ5",
-    price:1092000,
-    image:"images/products/sensor-19.png"
-},
-{
-    code:"990020",
-    category:"سنسور دور موتور",
-    title:"سنسور دور موتور206",
-    info:"مناسب 206تیپ2",
-    price:1092000,
-    image:"images/products/sensor-20.png"
-},
-{
-    code:"990019",
-    category:"سنسور دور موتور",
-    title:"سنسور دور موتور ساژم",
-    info:"مناسب 405,پارس,سمند,پراید,پیکان,RD",
-    price:839000,
-    image:"images/products/sensor-21.png"
-},
-{
-    code:"990066",
-    category:"سنسور دور موتور",
-    title:"سنسور دور موتورTU5بی سیم",
-    info:"مناسب 206,رانا",
-    price:1069000,
-    image:"images/products/sensor-22.png"
-},
-{
-    code:"990061",
-    category:"سنسور میل سوپاپ",
-    title:"سنسور میل سوپاپ پژو",
-    info:"مناسب 405,پارس,سمند",
-    price:1322000,
-    image:"images/products/sensor-23.png"
-},
-{
-    code:"990062",
-    category:"سنسور میل سوپاپ",
-    title:"سنسور میل سوپاپ پژوSSAT",
-    info:"مناسب 405,پارس,سمند",
-    price:1322000,
-    image:"images/products/sensor-24.png"
-},
-{
-    code:"990063",
-    category:"سنسور میل سوپاپ",
-    title:"سنسور میل سوپاپ پراید",
-    info:"مناسب پراید تیبا ساینا کوییک نیسان زامیاد زیمنس",
-    price:1322000,
-    image:"images/products/sensor-25.png"
-},
-{
-    code:"990025",
-    category:"سنسور کیلومتر",
-    title:"سنسور کیلومتر مگنتی",
-    info:"مناسب پراید",
-    price:632000,
-    image:"images/products/sensor-26.png"
-},
-{
-    code:"990026",
-    category:"سنسور کیلومتر",
-    title:"سنسور کیلومتر",
-    info:"مناسب 206",
-    price:724000,
-    image:"images/products/sensor-27.png"
-},
-{
-    code:"990027",
-    category:"سنسور کیلومتر",
-    title:"سنسور کیلومتر",
-    info:"مناسب پراید قدیم",
-    price:574000,
-    image:"images/products/sensor-28.png"
-},
-{
-    code:"990029",
-    category:"سنسور کیلومتر",
-    title:"سنسور کیلومتر پایه بلند پینیون دار",
-    info:"مناسب 405,پارس,سمند",
-    price:793000,
-    image:"images/products/sensor-29.png"
-},
-{
-    code:"990064",
-    category:"سنسور کیلومتر",
-    title:"سنسور کیلومتر پیکان",
-    info:"مناسب پیکان",
-    price:563000,
-    image:"images/products/sensor-30.png"
-},
-{
-    code:"990065",
-    category:"سنسور کیلومتر",
-    title:"سنسور کیلومتر روآ",
-    info:"مناسب روآ",
-    price:563000,
-    image:"images/products/sensor-31.png"
-},
-{
-    code:"9900101",
-    category:"سنسور اکسیژن",
-    title:"سنسور اکسیژن ساژم",
-    info:"مناسب405 پارس سمند 206 پراید پیکان  ",
-    price:1138000,
-    image:"images/products/sensor-32.png"
-},
-{
-    code:"990012",
-    category:"سنسور اکسیژن",
-    title:"سنسور اکسیژنME17 سوکت مشکی",
-    info:"مناسب دنا سورن سمندEF7 207 207",
-    price:5048000,
-    image:"images/products/sensor-33.png"
-},
-{
-    code:"990112",
-    category:"سنسور دمای اب",
-    title:"فشنگی اتومات پراید",
-    info:"مناسب پراید",
-    price:517000,
-    image:"images/products/sensor-34.png"
-},
-{
-    code:"990013",
-    category:"سنسور اکسیژن",
-    title:"سنسور اکسیژن زیمنس",
-    info:"مناسب 405 پارس سمند پراید تیبا ساینا کوییک 206 207 رانا",
-    price:4542000,
-    image:"images/products/sensor-35.png"
-},
-{
-    code:"990014",
-    category:"سنسور اکسیژن",
-    title:"سنسور اکسیژنٍٍEF7",
-    info:"مناسب سورن دنا سمندEF7",
-    price:7923000,
-    image:"images/products/sensor-36.png"
-},
-{
-    code:"990015",
-    category:"سنسور اکسیژن",
-    title:"سنسور اکسیژنٍٍ بوش سیم بلند",
-    info:"مناسب پارس سمند 405",
-    price:4772000,
-    image:"images/products/sensor-36.png"
+    price:1598800,
+    image:"images/products/sensor-10.png",
+    brand:"skp"
 },
 
 {
+    code:"990050",
+    category:"سنسور",
+    title:"سنسور دریچه گاز طرح زیمنس ",
+    info:"مناسب تیبا,پراید,کوییک,ساینا,رانا",
+    price:1598800,
+    image:"images/products/sensor-11.png",
+    brand:"skp"
+},
+
+{
+    code:"990001",
+    category:"سنسور",
+    title:"سنسور تی مپ دو اورینگ",
+    info:"مناسب پژو405,پارس,سمند",
+    price:1668800,
+    image:"images/products/sensor-12.png",
+    brand:"skp"
+},
+
+{
+    code:"990003",
+    category:"سنسور",
+    title:"سنسور تی مپ206",
+    info:"مناسب 206,207",
+    price:1718800,
+    image:"images/products/sensor-13.png",
+    brand:"skp"
+},
+
+{
+    code:"990005",
+    category:"سنسور",
+    title:"سنسور تی مپ خرگوشی",
+    info:"مناسب 405,پارس,سمند",
+    price:1668800,
+    image:"images/products/sensor-14.png",
+    brand:"skp"
+},
+
+{
+    code:"990007",
+    category:"سنسور",
+    title:"سنسور تی مپ ساژم",
+    info:"مناسب پراید,نیسان زامیاد بوش,سمند طرحEF7",
+    price:1668800,
+    image:"images/products/sensor-15.png",
+    brand:"skp"
+},
+
+{
+    code:"990009",
+    category:"سنسور",
+    title:"سنسور تی مپ زیمنس",
+    info:"مناسب پراید,نیسان زامیاد بوش,سمند طرحEF7",
+    price:1668800,
+    image:"images/products/sensor-16.png",
+    brand:"skp"
+},
+
+{
+    code:"990016",
+    category:"سنسور",
+    title:"سنسور دور موتور سیم دار",
+    info:"مناسب 206,207,رانا",
+    price:1488800,
+    image:"images/products/sensor-17.png",
+    brand:"skp"
+},
+
+{
+    code:"990017",
+    category:"سنسور",
+    title:"سنسور دور موتور زیمنس",
+    info:"مناسب 405,پژوپارس,سمند,پراید,تیبا ساینا کوییک پیکان وانت روآ",
+    price:918800,
+    image:"images/products/sensor-18.png",
+    brand:"skp"
+},
+{
+    code:"990018",
+    category:"سنسور",
+    title:"سنسور دور موتور206",
+    info:"مناسب 206تیپ5",
+    price:908800,
+    image:"images/products/sensor-19.png",
+    brand:"skp"
+},
+{
+    code:"990020",
+    category:"سنسور",
+    title:"سنسور دور موتور206",
+    info:"مناسب 206تیپ2",
+    price:908800,
+    image:"images/products/sensor-20.png",
+    brand:"skp"
+},
+{
+    code:"990019",
+    category:"سنسور",
+    title:"سنسور دور موتور ساژم",
+    info:"مناسب 405,پارس,سمند,پراید,پیکان,RD",
+    price:748800,
+    image:"images/products/sensor-21.png",
+    brand:"skp"
+},
+{
+    code:"990066",
+    category:"سنسور",
+    title:"سنسور دور موتورTU5بی سیم",
+    info:"مناسب 206,رانا",
+    price:922800,
+    image:"images/products/sensor-22.png",
+    brand:"skp"
+},
+{
+    code:"990061",
+    category:"سنسور",
+    title:"سنسور میل سوپاپ پژو",
+    info:"مناسب 405,پارس,سمند",
+    price:922800,
+    image:"images/products/sensor-23.png",
+    brand:"skp"
+},
+{
+    code:"990062",
+    category:"سنسور",
+    title:"سنسور میل سوپاپ پژوSSAT",
+    info:"مناسب 405,پارس,سمند",
+    price:922800,
+    image:"images/products/sensor-24.png",
+    brand:"skp"
+},
+{
+    code:"990063",
+    category:"سنسور",
+    title:"سنسور میل سوپاپ پراید",
+    info:"مناسب پراید تیبا ساینا کوییک نیسان زامیاد زیمنس",
+    price:922800,
+    image:"images/products/sensor-25.png",
+    brand:"skp"
+},
+{
+    code:"990025",
+    category:"سنسور",
+    title:"سنسور کیلومتر مگنتی",
+    info:"مناسب پراید",
+    price:488800,
+    image:"images/products/sensor-26.png",
+    brand:"skp"
+},
+{
+    code:"990026",
+    category:"سنسور",
+    title:"سنسور کیلومتر 206",
+    info:"مناسب 206",
+    price:588000,
+    image:"images/products/sensor-27.png",
+    brand:"skp"
+},
+{
+    code:"990027",
+    category:"سنسور",
+    title:"سنسور کیلومتر پراید",
+    info:"مناسب پراید قدیم",
+    price:430800,
+    image:"images/products/sensor-28.png",
+    brand:"skp"
+},
+{
+    code:"990029",
+    category:"سنسور",
+    title:"سنسور کیلومتر پایه بلند پینیون دار",
+    info:"مناسب 405,پارس,سمند",
+    price:588800,
+    image:"images/products/sensor-29.png",
+    brand:"skp"
+},
+{
+    code:"990064",
+    category:"سنسور",
+    title:"سنسور کیلومتر پیکان",
+    info:"مناسب پیکان",
+    price:438800,
+    image:"images/products/sensor-30.png",
+    brand:"skp"
+},
+{
+    code:"990065",
+    category:"سنسور",
+    title:"سنسور کیلومتر روآ",
+    info:"مناسب روآ",
+    price:438800,
+    image:"images/products/sensor-31.png",
+    brand:"skp"
+},
+{
+    code:"990011",
+    category:"سنسور",
+    title:"سنسور اکسیژن ساژم",
+    info:"مناسب405 پارس سمند 206 پراید پیکان  ",
+    price:3328800,
+    image:"images/products/sensor-32.png",
+    brand:"skp"
+},
+{
+    code:"990012",
+    category:"سنسور",
+    title:"سنسور اکسیژنME17 سوکت مشکی",
+    info:"مناسب دنا سورن سمندEF7 207 207",
+    price:4478800,
+    image:"images/products/sensor-33.png",
+    brand:"skp"
+},
+{
+    code:"990112",
+    category:"سنسور",
+    title:"سنسور اکسیژن ME17سوکت طوسی",
+    info:"مناسب دنا سورن سمند 206 207",
+    price:4478800,
+    image:"images/products/sensor-34.png",
+    brand:"skp"
+},
+{
+    code:"990013",
+    category:"سنسور",
+    title:"سنسور اکسیژن زیمنس",
+    info:"مناسب 405 پارس سمند پراید تیبا ساینا کوییک 206 207 رانا",
+    price:3328800,
+    image:"images/products/sensor-35.png",
+    brand:"skp"
+},
+{
+    code:"990014",
+    category:"سنسور",
+    title:"سنسور اکسیژنٍٍEF7",
+    info:"مناسب سورن دنا سمندEF7",
+    price:7578800,
+    image:"images/products/sensor-36.png",
+    brand:"skp"
+},
+{
     code:"990015",
-    category:"سنسور اکسیژن",
+    category:"سنسور",
     title:"سنسور اکسیژن ساژم سیم بلند",
     info:"مناسب 405 پارس سمند",
-    price:7923000,
-    image:"images/products/sensor-37.png"
+    price:3398800,
+    image:"images/products/sensor-37.png",
+    brand:"skp"
 },
 {
     code:"990113",
-    category:"سنسور اکسیژن",
+    category:"سنسور",
     title:"سنسور اکسیژن زیمنس سیم بلند",
     info:"مناسب 405 پارس  سمند",
-    price:4772000,
-    image:"images/products/sensor-38.png"
+    price:3398800,
+    image:"images/products/sensor-38.png",
+    brand:"skp"
 },
 {
     code:"990072",
-    category:"سنسور چرخABS",
+    category:"سنسور",
     title:"سنسور ABS بوش سوکت ابی چرخ جلو",
     info:"مناسب 206",
-    price:700000,
-    image:"images/products/sensor-39.png"
+    price:1368800,
+    image:"images/products/sensor-39.png",
+    brand:"skp"
 },
 {
     code:"990073",
-    category:"سنسور چرخABS",
+    category:"سنسور",
     title:"سنسور ABS بوش سوکت ابی چرخ عقب",
     info:"مناسب 206",
-    price:700000,
-    image:"images/products/sensor-40.png"
+    price:1488800,
+    image:"images/products/sensor-40.png",
+    brand:"skp"
 },
 {
     code:"990074",
-    category:"سنسور چرخABS",
+    category:"سنسور",
     title:"سنسور ABS زیمنس چرخ جلو",
     info:"مناسب 206 رانا",
-    price:700000,
+    price:1368800,
     image:"images/products/sensor-41.png",
     brand:"skp"
 },
 {
     code:"990075",
-    category:"سنسور چرخABS",
+    category:"سنسور",
     title:"سنسور ABS زیمنس طوسی سوکت ابی چرخ عقب",
     info:"مناسب 206",
-    price:700000,
+    price:1488800,
     image:"images/products/sensor-42.png",
     brand:"skp"
 },
 {
     code:"990076",
-    category:"سنسور چرخABS",
+    category:"سنسور",
     title:"سنسور ABS زیمنس چرخ عقب",
     info:"مناسب رانا",
-    price:700000,
+    price:1488800,
     image:"images/products/sensor-43.png",
     brand:"skp"
 },
 {
     code:"990077",
-    category:"سنسور چرخABS",
+    category:"سنسور",
     title:"سنسور ABS تیبا چرخ چلو",
     info:"مناسب تیبا ساینا کوییک",
-    price:700000,
+    price:1328800,
     image:"images/products/sensor-44.png",
     brand:"skp"
 },
 {
     code:"990078",
-    category:"سنسور چرخABS",
+    category:"سنسور",
     title:"سنسور ABS تیبا چرخ عقب",
     info:"مناسب تیبا ساینا کوییک",
-    price:700000,
+    price:1328800,
     image:"images/products/sensor-45.png",
     brand:"skp"
 },
 {
     code:"990079",
-    category:"سنسور چرخABS",
+    category:"سنسور",
     title:"سنسور ABS  پژو زیمنس چرخ جلو",
     info:"مناسب 405 پارس سمنئ",
-    price:700000,
+    price:1368800,
     image:"images/products/sensor-46.png",
     brand:"skp"
 },
 {
     code:"990080",
-    category:"سنسور چرخABS",
+    category:"سنسور",
     title:"سنسور ABS زیمنس پژو چرخ عقب راست",
     info:"مناسب 405 پارس سمند",
-    price:700000,
+    price:1328800,
     image:"images/products/sensor-47.png",
     brand:"skp"
 },
 {
     code:"990081",
-    category:"سنسور چرخABS",
+    category:"سنسور",
     title:"سنسور ABS زمنس پژو چرخ عقب چپ",
     info:"مناسب 405 پارس سمند",
-    price:700000,
+    price:1328800,
     image:"images/products/sensor-48.png",
     brand:"skp"
 },
 {
     code:"990082",
-    category:"سنسور چرخABS",
+    category:"سنسور",
     title:"سنسور ABS زیمنس چرخ جلو پراید",
     info:"مناسب پراید",
-    price:700000,
+    price:1388800,
     image:"images/products/sensor-49.png",
     brand:"skp"
 },
 {
     code:"990083",
-    category:"سنسور چرخABS",
+    category:"سنسور",
     title:"سنسور ABS زیمنس چرخ عقب  پراید",
     info:"مناسب پراید",
-    price:700000,
+    price:1388800,
     image:"images/products/sensor-50.png",
     brand:"skp"
 },
 {
     code:"990085",
-    category:"سنسور چرخABS",
+    category:"سنسور",
     title:"سنسور ABS پژو طرح بوش جلو",
     info:"مناسب پژو",
-    price:700000,
+    price:1488800,
     image:"images/products/sensor-51.png",
     brand:"skp"
 },
 {
     code:"990087",
-    category:"سنسور چرخABS",
+    category:"سنسور",
     title:"سنسور ABS پژو طرح بوس عقب چپ",
     info:"مناسب پژو",
-    price:700000,
+    price:1368800,
     image:"images/products/sensor-52.png",
     brand:"skp"
 },
 {
     code:"990086",
-    category:"سنسور چرخABS",
+    category:"سنسور",
     title:"سنسور ABS پژو طرح بوش عقب را",
     info:"مناسب پژو",
-    price:700000,
+    price:1368800,
     image:"images/products/sensor-53.png",
     brand:"skp"
 },
 {
     code:"990084",
-    category:"سنسور چرخABS",
+    category:"سنسور",
     title:"سنسور ABS زیمنس چرخ عقب پراید وانت",
     info:"مناسب پراید وانت",
-    price:700000,
+    price:1348800,
     image:"images/products/sensor-54.png",
     brand:"skp"
 },
 {
     code:"990031",
-    category:"سنسور دمای اب",
+    category:"سنسور",
     title:"سنسور دمای آب",
     info:"مناسب 206",
-    price:402000,
+    price:408800,
     image:"images/products/sensor-55.png",
     brand:"skp"
 },
 {
     code:"990034",
-    category:"سنسور دمای اب",
+    category:"سنسور",
     title:"سنسور دمای اب سه فیش مشکیEF7",
     info:"مناسب سمند سورنا دنا",
-    price:517000,
+    price:518800,
     image:"images/products/sensor-56.png",
     brand:"skp"
 },
 {
     code:"990038",
-    category:"سنسور دمای اب",
+    category:"سنسور",
     title:"سنسور دمای اب سه فیش طوسیEF7",
     info:"مناسب سمند سورن دنا",
-    price:517000,
+    price:518800,
     image:"images/products/sensor-57.png",
     brand:"skp"
 },
 {
     code:"990035",
-    category:"سنسور دمای اب",
-    title:"سنسور دمای اب دوفیش سبز ساژم",
+    category:"سنسور",
+    title:"سنسور دمای اب  دوفیش سبز ساژم",
     info:"مناسب 405 پارس سمند پراید نیسان",
-    price:367000,
+    price:298800,
     image:"images/products/sensor-58.png",
     brand:"skp"
 },
 {
     code:"990037",
-    category:"سنسور دمای اب",
+    category:"سنسور",
     title:"سنسور دمای اب دو فیش زیمنس مشکی",
     info:"مناسب 405 پارس سمند پراید تیبا کوییک ساینا نیسان رانمیاد",
-    price:367000,
+    price:298800,
     image:"images/products/sensor-59.png",
     brand:"skp"
 },
 {
     code:"990040",
-    category:"سنسور دمای اب",
-    title:"سنسور دمای اب تک فیش ابی",
-    info:"مناسب 405 پارس سمند",
-    price:402000,
+    category:"سنسور",
+    title:"سنسور دمای اب  تک فیش ابی ",
+    info:"مناسب 405 پارس سمند ",
+    price:346800,
     image:"images/products/sensor-60.png",
     brand:"skp"
 },
 {
     code:"990044",
-    category:"سنسور دمای اب",
+    category:"سنسور",
     title:"سنسور دمای پشت امپر پراید مشکی",
     info:"مناسب پراید",
-    price:241000,
+    price:178800,
     image:"images/products/sensor-61.png",
     brand:"skp"
 },
 {
     code:"990041",
-    category:"سنسور دمای اب",
+    category:"سنسور",
     title:"سنسور دمای پشت امپر پراید قرمز",
     info:"مناسب پراید",
-    price:241000,
+    price:178800,
     image:"images/products/sensor-62.png",
     brand:"skp"
 },
 {
     code:"990042",
-    category:"سنسور دمای اب",
-    title:"سنسور دمای اب سه فیش سبز",
+    category:"سنسور",
+    title:"سنسور دمای اب  سه فیش سبز",
     info:"مناسب پیکان",
-    price:540000,
+    price:442800,
     image:"images/products/sensor-63.png",
     brand:"skp"
 },
 {
     code:"990052",
-    category:"سنسور دمای اب",
-    title:"سنسور دمای اب سه فیش سبزEF7",
+    category:"سنسور",
+    title:"سنسور دمای اب  سه فیش سبزEF7",
     info:"",
-    price:517000,
+    price:562800,
     image:"images/products/sensor-64.png",
     brand:"skp"
 },
 {
     code:"990039",
-    category:"سنسور دمای اب",
-    title:"سنسور دمای اب دو فیش قهوه ای",
-    info:"مناسب 405 پارس سمند",
-    price:770000,
+    category:"سنسور",
+    title:"سنسور دمای اب  دو فیش قهوه ای",
+    info:"مناسب 405 پارس سمند ",
+    price:442800,
     image:"images/products/sensor-65.png",
     brand:"skp"
 },
 {
     code:"990056",
-    category:"سنسور دمای اب",
-    title:"سنسور دمای اب سه فیش آبی",
+    category:"سنسور",
+    title:"سنسور دمای اب  سه فیش آبی",
     info:"مناسب پیکان",
-    price:540000,
+    price:442800,
     image:"images/products/sensor-66.png",
     brand:"skp"
 },
@@ -640,7 +679,7 @@ window.products = {
     category:"فشنگی",
     title:"فشنگی حرارتی چهار فصل پراید",
     info:"مناسب پراید",
-    price:517000,
+    price:539800,
     image:"images/products/sensor-67.png",
     brand:"skp"
 },
@@ -649,7 +688,7 @@ window.products = {
     category:"استپر",
     title:"استپر موتور پژو206 تیپ 2قدیم",
     info:"مناسب 206 تیپ2",
-    price:1598000,
+    price:1654800,
     image:"images/products/sensor-68.png",
     brand:"skp"
 },
@@ -658,7 +697,7 @@ window.products = {
     category:"استپر",
     title:"استپر موتور L90",
     info:"مناسب تندر90 مگان ساندرو",
-    price:2012000,
+    price:2058800,
     image:"images/products/sensor-69.png",
     brand:"skp"
 },
@@ -667,7 +706,7 @@ window.products = {
     category:"استپر",
     title:"استپر موتور پژو",
     info:"مناسب 2405 پارس سمند",
-    price:1598000,
+    price:1658800,
     image:"images/products/sensor-70.png",
     brand:"skp"
 },
@@ -676,7 +715,7 @@ window.products = {
     category:"استپر",
     title:"استپر موتور پراید",
     info:"مناسب پراید تیبا ساینا کوییک پیکان",
-    price:1598000,
+    price:1658800,
     image:"images/products/sensor-71.png",
     brand:"skp"
 },
@@ -685,142 +724,142 @@ window.products = {
     category:"استپر",
     title:"استپر موتور نیسان",
     info:"مناسب نیسان وانت",
-    price:1598000,
+    price:1107500,
     image:"images/products/sensor-72.png",
     brand:"skp"
 },
 {
     code:"960040",
-    category:"دریچه گاز کامل",
+    category:"دریچه گاز",
     title:"دریچه گاز کامل ساژمXU7 با سنسور دمای اب هوای ورودی",
     info:"مناسب پژو",
-    price:7302000,
+    price:7588800,
     image:"images/products/sensor-73.png",
     brand:"skp"
 },
 {
     code:"960041",
-    category:"دریچه گاز کامل",
+    category:"دریچه گاز",
     title:"دریچه گاز کامل زیمنسXU7",
     info:"مناسب پژو",
-    price:7072000,
+    price:7388800,
     image:"images/products/sensor-74.png",
     brand:"skp"
 },
 {
     code:"960043",
-    category:"دریچه گاز کامل",
+    category:"دریچه گاز",
     title:"دریچه گاز کامل پراید زیمنس",
     info:"مناسب پراید",
-    price:7072000,
+    price:1,
     image:"images/products/sensor-76.png",
     brand:"skp"
 },
 {
     code:"960044",
-    category:"دریچه گاز کامل",
+    category:"دریچه گاز",
     title:"دریچه گاز کامل پراید و پیکان",
     info:"مناسب پراید پیکان RD",
-    price:7072000,
+    price:7388800,
     image:"images/products/sensor-77.png",
     brand:"skp"
 },
 {
     code:"960001",
-    category:"سوزن انژکتور",
+    category:"سوزن",
     title:"سوزن انژکتور مخروطی",
     info:"مناسب پژو پارس سمند",
-    price:3093000,
+    price:3322800,
     image:"images/products/sensor-78.png",
     brand:"skp"
 },
 {
     code:"960002",
-    category:"سوزن انژکتور",
+    category:"سوزن",
     title:"سوزن انژکتور زیمنس کوتاه 6سوراخ",
     info:"مناسب پژو پارس سمند",
-    price:2403000,
+    price:2586800,
     image:"images/products/sensor-79.png",
     brand:"skp"
 },
 {
     code:"960003",
-    category:"سوزن انژکتور",
+    category:"سوزن",
     title:"سوزن انژکتور تک سوراخ",
     info:"مناسب پژو206 پیکان",
-    price:2403000,
+    price:2586800,
     image:"images/products/sensor-80.png",
     brand:"skp"
 },
 {
     code:"960005",
-    category:"سوزن انژکتور",
-    title:"سوزن انژکتور زیمنس",
+    category:"سوزن",
+    title:"سوزن انژکتور زیمنس ",
     info:"مناسب پراید تیبا ساینا کوییک آریسان روآ",
-    price:2403000,
+    price:2586800,
     image:"images/products/sensor-81.png",
     brand:"skp"
 },
 {
     code:"960007",
-    category:"سوزن انژکتور",
+    category:"سوزن",
     title:"سوزن انژکتور سازم سوکت بیضی",
     info:"مناسب پراید",
-    price:2403000,
+    price:1786800,
     image:"images/products/sensor-82.png",
     brand:"skp"
 },
 {
     code:"960009",
-    category:"سوزن انژکتور",
+    category:"سوزن",
     title:"سوزن انژکتور پژو SLC",
     info:"مناسب پژو پارس سمند پیکان",
-    price:2403000,
+    price:1786800,
     image:"images/products/sensor-83.png",
     brand:"skp"
 },
 {
     code:"9600010",
-    category:"سوزن انژکتور",
+    category:"سوزن",
     title:"سوزن انژکتور 6سوراخ",
     info:"مناسب رانا سمندEF7",
-    price:2403000,
+    price:1786800,
     image:"images/products/sensor-84.png",
     brand:"skp"
 },
 {
     code:"9600017",
-    category:"مغزی پمپ بنزین",
+    category:"مغزی",
     title:"مغزی پمپ بنزین206",
     info:"مناسب 206",
-    price:2633000,
+    price:1786800,
     image:"images/products/sensor-85.png",
     brand:"skp"
 },
 {
     code:"9600019",
-    category:"مغزی پمپ بنزین",
+    category:"مغزی",
     title:"مغزی پمپ بنزین405",
     info:"مناسب 405 پارس سمند",
-    price:2518000,
+    price:1718800,
     image:"images/products/sensor-86.png",
     brand:"skp"
 },
 {
     code:"9600021",
-    category:"مغزی پمپ بنزین",
+    category:"مغزی",
     title:"مغزی پمپ بنزین پراید",
     info:"مناسب پراید تیبا",
-    price:2518000,
+    price:1718800,
     image:"images/products/sensor-87.png",
     brand:"skp"
 },
 {
     code:"9600022",
-    category:"مغزی پمپ بنزین",
+    category:"مغزی",
     title:"مغزی پمپ بنزینL90",
     info:"مناسب تندر90 پژوهای جدید",
-    price:2633000,
+    price:1718800,
     image:"images/products/sensor-88.png",
     brand:"skp"
 },
@@ -828,8 +867,8 @@ window.products = {
     code:"9600014",
     category:"مجموعه کامل",
     title:"مجموعه کامل پمپ بنزین بدون فشار شکن 7درجه",
-    info:"مناسب 405 پارس سمند",
-    price:8843000,
+    info:"مناسب 405 پارس سمند ",
+    price:7118800,
     image:"images/products/sensor-89.png",
     brand:"skp"
 },
@@ -837,8 +876,8 @@ window.products = {
     code:"9600018",
     category:"مجموعه کامل",
     title:"مجموعه کامل پمپ بنزین با فشار شکن 0درجه",
-    info:"مناسب 405 پارس سمند",
-    price:9188000,
+    info:"مناسب 405 پارس سمند ",
+    price:7786800,
     image:"images/products/sensor-90.png",
     brand:"skp"
 },
@@ -846,8 +885,8 @@ window.products = {
     code:"9600016",
     category:"مجموعه کامل",
     title:"مجموعه کامل پمپ بنزین با فشار شکن 7درجه",
-    info:"مناسب 405 پارس سمند",
-    price:9188000,
+    info:"مناسب 405 پارس سمند ",
+    price:7786800,
     image:"images/products/sensor-91.png",
     brand:"skp"
 },
@@ -856,7 +895,7 @@ window.products = {
     category:"مجموعه کامل",
     title:"مجموعه کامل پمپ بنزین",
     info:"مناسب پژو206",
-    price:10223000,
+    price:8848800,
     image:"images/products/sensor-92.png",
     brand:"skp"
 },
@@ -883,7 +922,7 @@ window.products = {
     category:"کویل",
     title:"کویل دوبل زیمنس پژو بدون براکت",
     info:"مناسب 405 پارس سمند روآRD",
-    price:1,
+    price:3888800,
     image:"images/products/sensor-95.png",
     brand:"skp"
 },
@@ -892,7 +931,7 @@ window.products = {
     category:"کویل",
     title:"کویل دوبل زیمنس پراید با براکت",
     info:"مناسب پراید تیبا ساینا کوییک نیسان زامیاد زیمنس",
-    price:1,
+    price:2014800,
     image:"images/products/sensor-96.png",
     brand:"skp"
 },
@@ -901,7 +940,7 @@ window.products = {
     category:"کویل",
     title:"کویل EF7",
     info:"مناسب سمند سورن دنا",
-    price:1,
+    price:2248800,
     image:"images/products/sensor-97.png",
     brand:"skp"
 },
@@ -910,7 +949,7 @@ window.products = {
     category:"کویل",
     title:"کویل زیمنس موتورTU5 رانایی",
     info:"مناسب رانا 206 تیپ5",
-    price:8832000,
+    price:9648800,
     image:"images/products/sensor-98.png",
     brand:"skp"
 },
@@ -919,7 +958,7 @@ window.products = {
     category:"کویل",
     title:"کویل زیمنس موتورTU5",
     info:"مناسب 206 تیپ5",
-    price:8832000,
+    price:9648800,
     image:"images/products/sensor-99.png",
     brand:"skp"
 },
@@ -928,7 +967,7 @@ window.products = {
     category:"کویل",
     title:"کویل زیمنس موتورTU3",
     info:"مناسب 206 تیپ2",
-    price:8602000,
+    price:9418800,
     image:"images/products/sensor-100.png",
     brand:"skp"
 },
@@ -946,7 +985,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"وایر برنجی پژو",
     info:"مناسب 405 پارس سمند",
-    price:1207000,
+    price:1718800,
     image:"images/products/sensor-102.png",
     brand:"skp"
 },
@@ -955,7 +994,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"وایر برنجی تیبا",
     info:"مناسب تیبا ساینا کوییک",
-    price:1207000,
+    price:1718800,
     image:"images/products/sensor-104.png",
     brand:"skp"
 },
@@ -964,7 +1003,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"وایر برنجی زیمنس پراید",
     info:"مناسب پراید",
-    price:1184000,
+    price:1689800,
     image:"images/products/sensor-105.png",
     brand:"skp"
 },
@@ -973,7 +1012,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"وایر برنجی ساژم پراید",
     info:"مناسب پراید",
-    price:1184000,
+    price:1689800,
     image:"images/products/sensor-106.png",
     brand:"skp"
 },
@@ -982,7 +1021,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"وایر برنجی آریسان",
     info:"مناسب آریسان روآ پیکان",
-    price:1092000,
+    price:1597800,
     image:"images/products/sensor-107.png",
     brand:"skp"
 },
@@ -991,7 +1030,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"بوت وایر پژو206",
     info:"مناسب 206 تیپ5",
-    price:528000,
+    price:539800,
     image:"images/products/sensor-108.png",
     brand:"skp"
 },
@@ -1036,7 +1075,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"وایر برنجی تقویتی",
     info:"مناسب پژو405 پارس سمند",
-    price:1294000,
+    price:1631800,
     image:"images/products/sensor-113.png",
     brand:"skp"
 },
@@ -1054,7 +1093,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"وایر برنجی تیبا تقویتی",
     info:"مناسب ساینا کوییک",
-    price:1294000,
+    price:1631800,
     image:"images/products/sensor-115.png",
     brand:"skp"
 },
@@ -1063,7 +1102,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"وایر برنجی زیمنس یورو4 تقویتی",
     info:"مناسب پراید",
-    price:1294000,
+    price:1631800,
     image:"images/products/sensor-116.png",
     brand:"skp"
 },
@@ -1072,7 +1111,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"وایر برنجی ساژم تقویتی",
     info:"مناسب پراید",
-    price:1253000,
+    price:1631800,
     image:"images/products/sensor-117.png",
     brand:"skp"
 },
@@ -1081,7 +1120,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"وایر برنجی زیمنس تقویتی",
     info:"مناسب پراید",
-    price:1253000,
+    price:1597800,
     image:"images/products/sensor-118.png",
     brand:"skp"
 },
@@ -1090,7 +1129,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"بوت وایر پژو206",
     info:"مناسب 206 تیپ2",
-    price:528000,
+    price:539800,
     image:"images/products/sensor-119.png",
     brand:"skp"
 },
@@ -1099,7 +1138,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"بوت وایر EF7",
     info:"مناسب سمند سورن دنا",
-    price:540000,
+    price:658800,
     image:"images/products/sensor-120.png",
     brand:"skp"
 },
@@ -1108,7 +1147,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"بوت وایر رانا",
     info:"مناسب رانا",
-    price:540000,
+    price:658800,
     image:"images/products/sensor-121.png",
     brand:"skp"
 },
@@ -1117,7 +1156,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"بوت وایر الدور",
     info:"مناسب مگان ساندرو L90",
-    price:517000,
+    price:598800,
     image:"images/products/sensor-122.png",
     brand:"skp"
 },
@@ -1126,7 +1165,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"بوت وایر زانتیا",
     info:"مناسب زانتیا",
-    price:551000,
+    price:608800,
     image:"images/products/sensor-123.png",
     brand:"skp"
 },
@@ -1135,7 +1174,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"وایر برنجی زیمنس پراید یورو4",
     info:"مناسب پراید",
-    price:1230000,
+    price:1718800,
     image:"images/products/sensor-124.png",
     brand:"skp"
 },
@@ -1144,7 +1183,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"وایر برنجی پراید کاربراتور",
     info:"مناسب پراید",
-    price:1230000,
+    price:1828800,
     image:"images/products/sensor-125.png",
     brand:"skp"
 },
@@ -1153,7 +1192,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"بوت وایر رانا فنربلند",
     info:"مناسب رانا",
-    price:551000,
+    price:678800,
     image:"images/products/sensor-126.png",
     brand:"skp"
 },
@@ -1162,7 +1201,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"بوت وایر EF7 کروز",
     info:"مناسب سمندEF7 سورن دنا",
-    price:551000,
+    price:678800,
     image:"images/products/sensor-127.png",
     brand:"skp"
 },
@@ -1171,7 +1210,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"بوت وایر والیو",
     info:"مناسب مگان ساندرو L90",
-    price:528000,
+    price:596800,
     image:"images/products/sensor-128.png",
     brand:"skp"
 },
@@ -1180,7 +1219,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"بوت وایر برو",
     info:"مناسب مگان ساندرو L90",
-    price:528000,
+    price:596800,
     image:"images/products/sensor-129.png",
     brand:"skp"
 },
@@ -1189,7 +1228,7 @@ window.products = {
     category:"شمع",
     title:"شمع پایه کوتاه دوپلاتین",
     info:"مناسب گروه پژو سمند پراید روآ",
-    price:317000,
+    price:339800,
     image:"images/products/sensor-130.png",
     brand:"skp"
 },
@@ -1198,7 +1237,7 @@ window.products = {
     category:"شمع",
     title:"شمع پایه کوتاه تک پلاتین",
     info:"مناسب گروه پژو سمند پراید روآ پیکان آریسان تیبا کوییک ساینا نیسان تندر90 ساندرو مگان 206تیپ2",
-    price:287000,
+    price:298800,
     image:"images/products/sensor-131.png",
     brand:"skp"
 },
@@ -1207,7 +1246,7 @@ window.products = {
     category:"شمع",
     title:"شمع یورو4",
     info:"مناسب پراید",
-    price:390000,
+    price:448800,
     image:"images/products/sensor-132.png",
     brand:"skp"
 },
@@ -1216,7 +1255,7 @@ window.products = {
     category:"شمع",
     title:"شمع پایه بلند تک پلاتین",
     info:"مناسب 206 207 تیپ5 رانا",
-    price:344000,
+    price:368800,
     image:"images/products/sensor-133.png",
     brand:"skp"
 },
@@ -1225,7 +1264,7 @@ window.products = {
     category:"دسته راهنما",
     title:"دسته راهنما با مه شکن",
     info:"مناسب سمندEF7 پارس سورن SLX",
-    price:2518000,
+    price:2632800,
     image:"images/products/sensor-134.png",
     brand:"skp"
 },
@@ -1234,7 +1273,7 @@ window.products = {
     category:"دسته راهنما",
     title:"دسته راهنما بدون مه شکن",
     info:"مناسب 405 روآ",
-    price:4128000,
+    price:2517800,
     image:"images/products/sensor-135.png",
     brand:"skp"
 },
@@ -1279,7 +1318,7 @@ window.products = {
     category:"دسته راهنما",
     title:"دسته راهنما بدون بوق",
     info:"مناسب رانا پلاس 206",
-    price:2633000,
+    price:2818800,
     image:"images/products/sensor-140.png",
     brand:"skp"
 },
@@ -1297,7 +1336,7 @@ window.products = {
     category:"دسته راهنما",
     title:"دسته برف پاک کن",
     info:"مناسب سمند EF7",
-    price:2288000,
+    price:2288800,
     image:"images/products/sensor-142.png",
     brand:"skp"
 },
@@ -1306,7 +1345,7 @@ window.products = {
     category:"دسته راهنما",
     title:"دسته برف پاک کن پژو",
     info:"مناسب 405 پارس سمند پیکان آریسان روآ",
-    price:2288000,
+    price:2288800,
     image:"images/products/sensor-143.png",
     brand:"skp"
 },
@@ -1315,7 +1354,7 @@ window.products = {
     category:"کلید",
     title:"کلید شیشه بالابر تک پل کاوردار",
     info:"مناسب پرایدصبا",
-    price:425000,
+    price:498800,
     image:"images/products/sensor-144.png",
     brand:"skp"
 },
@@ -1324,7 +1363,7 @@ window.products = {
     category:"کلید",
     title:"کلید شیشه بالابر دو پل کاوردار",
     info:"مناسب پرایدصبا",
-    price:459000,
+    price:518800,
     image:"images/products/sensor-145.png",
     brand:"skp"
 },
@@ -1333,7 +1372,7 @@ window.products = {
     category:"کلید",
     title:"کلید شیشه بالابر تک پل کاوردار",
     info:"مناسب پراید131",
-    price:425000,
+    price:498800,
     image:"images/products/sensor-146.png",
     brand:"skp"
 },
@@ -1342,7 +1381,7 @@ window.products = {
     category:"کلید",
     title:"کلید شیشه بالابر دو پل کاوردار",
     info:"مناسب پراید131",
-    price:459000,
+    price:518800,
     image:"images/products/sensor-147.png",
     brand:"skp"
 },
@@ -1351,7 +1390,7 @@ window.products = {
     category:"کلید",
     title:"کلید شیشه بالابر تک پل کاوردار",
     info:"مناسب پراید141",
-    price:425000,
+    price:498800,
     image:"images/products/sensor-148.png",
     brand:"skp"
 },
@@ -1360,7 +1399,7 @@ window.products = {
     category:"کلید",
     title:"کلید شیشه بالابر دو پل کاوردار",
     info:"مناسب پراید141",
-    price:459000,
+    price:518800,
     image:"images/products/sensor-149.png",
     brand:"skp"
 },
@@ -1369,7 +1408,7 @@ window.products = {
     category:"کلید",
     title:"کلید شیشه بالابر تک پل بدون کاور",
     info:"مناسب پراید تیبا",
-    price:425000,
+    price:498800,
     image:"images/products/sensor-150.png",
     brand:"skp"
 },
@@ -1378,7 +1417,7 @@ window.products = {
     category:"کلید",
     title:"کلید شیشه بالابر دو پل بدون کاور",
     info:"مناسب پراید تیبا",
-    price:459000,
+    price:518800,
     image:"images/products/sensor-151.png",
     brand:"skp"
 },
@@ -1387,7 +1426,7 @@ window.products = {
     category:"کلید",
     title:"کلید شیشه بالابر پژو سمت راننده اتومات",
     info:"مناسب پژو",
-    price:1,
+    price:598800,
     image:"images/products/sensor-152.png",
     brand:"skp"
 },
@@ -1396,7 +1435,7 @@ window.products = {
     category:"کلید",
     title:"کلید شیشه بالابر پژو سمت شاگرد معمولی",
     info:"مناسب پژو",
-    price:1,
+    price:598800,
     image:"images/products/sensor-153.png",
     brand:"skp"
 },
@@ -1405,7 +1444,7 @@ window.products = {
     category:"کلید",
     title:"کلید شیشه بالابر سمند سمت راننده اتومات",
     info:"مناسب سمند",
-    price:390000,
+    price:568800,
     image:"images/products/sensor-154.png",
     brand:"skp"
 },
@@ -1414,7 +1453,7 @@ window.products = {
     category:"کلید",
     title:"کلید شیشه بالابر سمند سمت شاگرد اتومات",
     info:"مناسب سمند",
-    price:390000,
+    price:568800,
     image:"images/products/sensor-155.png",
     brand:"skp"
 },
@@ -1423,7 +1462,7 @@ window.products = {
     category:"کلید",
     title:"کلید شیشه بالابر پژو دو پل اتومات",
     info:"مناسب 405 SLX پارس",
-    price:1437000,
+    price:1718800,
     image:"images/products/sensor-156.png",
     brand:"skp"
 },
@@ -1432,7 +1471,7 @@ window.products = {
     category:"کلید",
     title:"کلید شیشه بالابر پژو دو پل معمولی",
     info:"مناسب 405 SLX پارس",
-    price:1023000,
+    price:1138800,
     image:"images/products/sensor-157.png",
     brand:"skp"
 },
@@ -1441,7 +1480,7 @@ window.products = {
     category:"کلید",
     title:"کلید شیشه بالابر جلو تیپ2 قدیم",
     info:"مناسب 206 تیپ2",
-    price:1782000,
+    price:2088800,
     image:"images/products/sensor-158.png",
     brand:"skp"
 },
@@ -1450,7 +1489,7 @@ window.products = {
     category:"کلید",
     title:"کلید شیشه بالابر جلو تیپ5 قدیم",
     info:"مناسب 206 تیپ5",
-    price:3323000,
+    price:3388800,
     image:"images/products/sensor-159.png",
     brand:"skp"
 },
@@ -1459,7 +1498,7 @@ window.products = {
     category:"کلید",
     title:"کلید شیشه بالابر عقب 206",
     info:"مناسب 206",
-    price:2173000,
+    price:2408800,
     image:"images/products/sensor-160.png",
     brand:"skp"
 },
@@ -1468,7 +1507,7 @@ window.products = {
     category:"کلید",
     title:"کلید شیشه بالابر جلو تیپ5 تک سوکت",
     info:"مناسب 206 تیپ5",
-    price:3323000,
+    price:3388800,
     image:"images/products/sensor-161.png",
     brand:"skp"
 },
@@ -1477,7 +1516,7 @@ window.products = {
     category:"کلید",
     title:"کلید تنظیم آینه پژو",
     info:"مناسب 405 پارس تیبا ساینا کوییک",
-    price:482000,
+    price:638800,
     image:"images/products/sensor-162.png",
     brand:"skp"
 },
@@ -1486,7 +1525,7 @@ window.products = {
     category:"کلید",
     title:"کلید فلاشر پژو",
     info:"مناسب 405 روآو RD",
-    price:563000,
+    price:798800,
     image:"images/products/sensor-163.png",
     brand:"skp"
 },
@@ -1495,7 +1534,7 @@ window.products = {
     category:"کلید",
     title:"کلید فلاشر و قفل مرکزی",
     info:"مناسب 206",
-    price:839000,
+    price:1098800,
     image:"images/products/sensor-164.png",
     brand:"skp"
 },
@@ -1504,7 +1543,7 @@ window.products = {
     category:"کلید",
     title:"کلید فلاشر سمند",
     info:"مناسب سمند",
-    price:1322000,
+    price:1558800,
     image:"images/products/sensor-165.png",
     brand:"skp"
 },
@@ -1513,7 +1552,7 @@ window.products = {
     category:"کلید",
     title:"کلید فلاشر پیکان",
     info:"مناسب پیکان",
-    price:482000,
+    price:528800,
     image:"images/products/sensor-166.png",
     brand:"skp"
 },
@@ -1522,7 +1561,7 @@ window.products = {
     category:"استپ ترمز",
     title:"سوییچ اینرسی",
     info:"مناسب کلیه خودروها",
-    price:499500,
+    price:958800,
     image:"images/products/sensor-167.png",
     brand:"skp"
 },
@@ -1531,7 +1570,7 @@ window.products = {
     category:"استپ ترمز",
     title:"سوییچ استپ ترمز",
     info:"مناسب 405 پارس سمند",
-    price:172000,
+    price:218800,
     image:"images/products/sensor-168.png",
     brand:"skp"
 },
@@ -1540,7 +1579,7 @@ window.products = {
     category:"استپ ترمز",
     title:"سوییچ استپ ترمز 206",
     info:"مناسب 206 تیپ5 کوییک ساینا EF7",
-    price:420000,
+    price:498800,
     image:"images/products/sensor-169.png",
     brand:"skp"
 },
@@ -1549,7 +1588,7 @@ window.products = {
     category:"استپ ترمز",
     title:"سوییچ استپ ترمز پراید",
     info:"مناسب پراید تیبا ساینا کوییک",
-    price:418800,
+    price:288800,
     image:"images/products/sensor-170.png",
     brand:"skp"
 },
@@ -1558,7 +1597,7 @@ window.products = {
     category:"استپ ترمز",
     title:"سوییچ استپ ترمز دناوشاهین",
     info:"مناسب دنا شاهین",
-    price:420000,
+    price:498800,
     image:"images/products/sensor-1700.png",
     brand:"skp"
 },
@@ -1567,7 +1606,7 @@ window.products = {
     category:"رله",
     title:"رله دوبل",
     info:"مناسب گروه پراید پژو سمند روآ نیسان زامیاد اریسان پیکان تیبا کوییک",
-    price:804000,
+    price:804800,
     image:"images/products/sensor-171.png",
     brand:"skp"
 },
@@ -1576,7 +1615,7 @@ window.products = {
     category:"رله",
     title:"رله دوبل شفاف",
     info:"مناسب گروه پراید پژو سمند روآ نیسان زامیاد اریسان پیکان تیبا کوییک",
-    price:839000,
+    price:839800,
     image:"images/products/sensor-172.png",
     brand:"skp"
 },
@@ -1585,7 +1624,7 @@ window.products = {
     category:"رله",
     title:"رله فن سبز",
     info:"مناسب 206 207 رانا",
-    price:340000,
+    price:398800,
     image:"images/products/sensor-173.png",
     brand:"skp"
 },
@@ -1594,7 +1633,7 @@ window.products = {
     category:"رله",
     title:"رله فن کلاهدار پژو",
     info:"مناسب 405 پارس سمند",
-    price:356000,
+    price:401800,
     image:"images/products/sensor-174.png",
     brand:"skp"
 },
@@ -1603,7 +1642,7 @@ window.products = {
     category:"رله",
     title:"رله فن پراید انژکتور",
     info:"مناسب پراید",
-    price:379000,
+    price:418800,
     image:"images/products/sensor-175.png",
     brand:"skp"
 },
@@ -1612,7 +1651,7 @@ window.products = {
     category:"رله",
     title:"رله زرد تهویه داخل اتاق پژو",
     info:"مناسب 405 پارس سمند",
-    price:340000,
+    price:398800,
     image:"images/products/sensor-176.png",
     brand:"skp"
 },
@@ -1621,7 +1660,7 @@ window.products = {
     category:"رله",
     title:"رله صورتی",
     info:"مناسب تند90 ساندرو",
-    price:340000,
+    price:398800,
     image:"images/products/sensor-177.png",
     brand:"skp"
 },
@@ -1630,7 +1669,7 @@ window.products = {
     category:"رله",
     title:"رله سه قلو کولر پراید",
     info:"مناسب پراید",
-    price:954000,
+    price:1028800,
     image:"images/products/sensor-178.png",
     brand:"skp"
 },
@@ -1639,7 +1678,7 @@ window.products = {
     category:"رله",
     title:"میکرو رله سوزنی",
     info:"مناسب ساینا تیبا کوییک",
-    price:344000,
+    price:418800,
     image:"images/products/sensor-179.png",
     brand:"skp"
 },
@@ -1648,7 +1687,7 @@ window.products = {
     category:"رله",
     title:"میکرو رله چهارپایه مشکی",
     info:"مناسب 206 207 راناEF7",
-    price:340000,
+    price:398800,
     image:"images/products/sensor-180.png",
     brand:"skp"
 },
@@ -1657,7 +1696,7 @@ window.products = {
     category:"رله",
     title:"میکرو رله چهارپایه آبی",
     info:"مناسب 206 207 راناEF7",
-    price:259000,
+    price:398800,
     image:"images/products/sensor-181.png",
     brand:"skp"
 },
@@ -1666,7 +1705,7 @@ window.products = {
     category:"رله",
     title:"مقاومت فن پژو",
     info:"مناسب 206 207 راناEF7",
-    price:305000,
+    price:308800,
     image:"images/products/sensor-182.png",
     brand:"skp"
 },
@@ -1675,7 +1714,7 @@ window.products = {
     category:"رله",
     title:"مقاومت فن پراید",
     info:"مناسب 206 207 راناEF7",
-    price:305000,
+    price:308800,
     image:"images/products/sensor-183.png",
     brand:"skp"
 },
@@ -1684,7 +1723,7 @@ window.products = {
     category:"رله",
     title:"رله تقویت شیشه بالابر پژو",
     info:"مناسب 405 پارس سمند",
-    price:390000,
+    price:538800,
     image:"images/products/sensor-184.png",
     brand:"skp"
 },
@@ -1693,7 +1732,7 @@ window.products = {
     category:"رله",
     title:"رله تقویت شیشه بالابر پراید",
     info:"مناسب پراید",
-    price:379000,
+    price:538800,
     image:"images/products/sensor-185.png",
     brand:"skp"
 },
@@ -1702,7 +1741,7 @@ window.products = {
     category:"رله",
     title:"رله فن پراید کاربراتور",
     info:"مناسب پراید",
-    price:494000,
+    price:668800,
     image:"images/products/sensor-186.png",
     brand:"skp"
 },
@@ -1711,7 +1750,7 @@ window.products = {
     category:"رله",
     title:"میکرو رله پنج پایه مشکی",
     info:"مناسب 206 207 رانا EF7",
-    price:1,
+    price:980018,
     image:"images/products/sensor-187.png",
     brand:"skp"
 },
@@ -1720,7 +1759,7 @@ window.products = {
     category:"رله",
     title:"رله پنج پایه LED شفاف",
     info:"مناسب کلیه خودروها",
-    price:340000,
+    price:358800,
     image:"images/products/sensor-188.png",
     brand:"skp"
 },
@@ -1729,7 +1768,7 @@ window.products = {
     category:"رله",
     title:"رله فن کلاه دار شیشه ای پژو",
     info:"مناسب 405 پارس سمند",
-    price:379000,
+    price:418800,
     image:"images/products/sensor-189.png",
     brand:"skp"
 },
@@ -1738,7 +1777,7 @@ window.products = {
     category:"رله",
     title:"رله فن کلاه دار شیشه ای 100 آمپر",
     info:"مناسب 405 پارس سمند",
-    price:413000,
+    price:458800,
     image:"images/products/sensor-190.png",
     brand:"skp"
 },
@@ -1747,7 +1786,7 @@ window.products = {
     category:"رله",
     title:"رله فلاشر سبز پراید",
     info:"مناسب پراید",
-    price:31000,
+    price:458800,
     image:"images/products/sensor-191.png",
     brand:"skp"
 },
@@ -1756,7 +1795,7 @@ window.products = {
     category:"رله",
     title:"رله فلاشر طوسی پژو",
     info:"مناسب 405 پارس سمند روآ RD",
-    price:333000,
+    price:458800,
     image:"images/products/sensor-192.png",
     brand:"skp"
 },
@@ -1783,7 +1822,7 @@ window.products = {
     category:"جعبه فیوز",
     title:"جعبه فیوز کالسکه ای چهار سیم",
     info:"مناسب 405 پارس سمند روآ RD",
-    price:678000,
+    price:798800,
     image:"images/products/sensor-195.png",
     brand:"skp"
 },
@@ -1792,7 +1831,7 @@ window.products = {
     category:"جعبه فیوز",
     title:"جعبه فیوز کالسکه ای شیش سیم ABS",
     info:"مناسب 405 پارس سمند روآ آریسان",
-    price:839000,
+    price:958800,
     image:"images/products/sensor-196.png",
     brand:"skp"
 },
@@ -1801,7 +1840,7 @@ window.products = {
     category:"محرک",
     title:"محرک قفل درب پژو پنج فیش",
     info:"مناسب 405",
-    price:915000,
+    price:980019,
     image:"images/products/sensor-197.png",
     brand:"skp"
 },
@@ -1810,7 +1849,7 @@ window.products = {
     category:"محرک",
     title:"محرک قفل درب پراید پنج سیم",
     info:"مناسب پراید",
-    price:846000,
+    price:846800,
     image:"images/products/sensor-198.png",
     brand:"skp"
 },
@@ -1819,7 +1858,7 @@ window.products = {
     category:"محرک",
     title:"محرک قفل درب پراید دوسیم",
     info:"مناسب پراید",
-    price:823000,
+    price:828800,
     image:"images/products/sensor-199.png",
     brand:"skp"
 },
@@ -1828,7 +1867,7 @@ window.products = {
     category:"محرک",
     title:"محرک قفل درب پژو دوفیش",
     info:"مناسب 405",
-    price:880000,
+    price:888800,
     image:"images/products/sensor-200.png",
     brand:"skp"
 },
@@ -1846,7 +1885,7 @@ window.products = {
     category:"پمپ مخزن",
     title:"موتور پمپ مخزن شیشه شوی",
     info:"مناسب پراید",
-    price:724000,
+    price:728800,
     image:"images/products/sensor-202.png",
     brand:"skp"
 },
@@ -1855,7 +1894,7 @@ window.products = {
     category:"پمپ مخزن",
     title:"موتور پمپ مخزن شیشه شوی",
     info:"مناسب 405 سمند",
-    price:685000,
+    price:688800,
     image:"images/products/sensor-203.png",
     brand:"skp"
 },
@@ -1864,7 +1903,7 @@ window.products = {
     category:"پمپ مخزن",
     title:"موتور پمپ مخزن شیشه شوی دوخروجی",
     info:"مناسب 206",
-    price:862000,
+    price:868800,
     image:"images/products/sensor-204.png",
     brand:"skp"
 },
@@ -1873,7 +1912,7 @@ window.products = {
     category:"فشنگی",
     title:"فشنگی دنده عقب 206",
     info:"مناسب 206",
-    price:482000,
+    price:488800,
     image:"images/products/sensor-206.png",
     brand:"skp"
 },
@@ -1882,7 +1921,7 @@ window.products = {
     category:"فشنگی",
     title:"فشنگی دنده عقب 405",
     info:"مناسب 405 پارس سمند",
-    price:471000,
+    price:478800,
     image:"images/products/sensor-207.png",
     brand:"skp"
 },
@@ -1891,7 +1930,7 @@ window.products = {
     category:"فشنگی",
     title:"فشنگی دنده عقب پراید و تیبا",
     info:"مناسب پراید تیبا ساینا کوییک",
-    price:540000,
+    price:548800,
     image:"images/products/sensor-208.png",
     brand:"skp"
 },
@@ -1900,7 +1939,7 @@ window.products = {
     category:"فشار روغن",
     title:"سوییچ فشار روغن تک فیش EF7",
     info:"مناسب EF7",
-    price:340000,
+    price:348800,
     image:"images/products/sensor-209.png",
     brand:"skp"
 },
@@ -1909,7 +1948,7 @@ window.products = {
     category:"فشار روغن",
     title:"سوییچ فشار روغن تک فیش 206",
     info:"مناسب پژو 206",
-    price:340000,
+    price:1138800,
     image:"images/products/sensor-210.png",
     brand:"skp"
 },
@@ -1918,7 +1957,7 @@ window.products = {
 {
     code:"990055",
     category:"فشار روغن",
-    title:"سوییچ فشار روغن",
+    title:"سوییچ فشار روغن405",
     info:"مناسب 405 پارس سمند",
     price:379500,
     image:"images/products/sensor-211.png",
@@ -1927,7 +1966,7 @@ window.products = {
 {
     code:"990057",
     category:"فشار روغن",
-    title:"سوییچ فشار روغن",
+    title:"سوییچ فشار روغن تیبا",
     info:"مناسب تیبا",
     price:321000,
     image:"images/products/sensor-212.png",
@@ -1938,7 +1977,7 @@ window.products = {
     category:"فشار روغن",
     title:"سوییچ فشار روغن تک فیش",
     info:"مناسب پراید",
-    price:258800,
+    price:328800,
     image:"images/products/sensor-213.png",
     brand:"skp"
 },
@@ -1956,7 +1995,7 @@ window.products = {
     category:"بوق",
     title:"بوق High-low",
     info:"مناسب پژو",
-    price:2242000,
+    price:2288800,
     image:"images/products/sensor-215.png",
     brand:"skp"
 },
@@ -1965,7 +2004,7 @@ window.products = {
     category:"بوق",
     title:"بوق پراید",
     info:"مناسب پراید",
-    price:896000,
+    price:918800,
     image:"images/products/sensor-216.png",
     brand:"skp"
 },
@@ -1974,7 +2013,7 @@ window.products = {
     category:"بوق",
     title:"بوق پژو 206",
     info:"مناسب 206",
-    price:1092000,
+    price:1208800,
     image:"images/products/sensor-217.png",
     brand:"skp"
 },
@@ -1983,7 +2022,7 @@ window.products = {
     category:"ذغال",
     title:"ذغال استارت پژو",
     info:"مناسب پژو",
-    price:678000,
+    price:718800,
     image:"images/products/sensor-218.png",
     brand:"skp"
 },
@@ -1992,7 +2031,7 @@ window.products = {
     category:"ذغال",
     title:"ذغال دینام پژو",
     info:"مناسب پژو",
-    price:137000,
+    price:159800,
     image:"images/products/sensor-219.png",
     brand:"skp"
 },
@@ -2001,7 +2040,7 @@ window.products = {
     category:"اورینگ",
     title:"اورینگ سوزن انژکتور 206",
     info:"مناسب 206 پیکان",
-    price:225000,
+    price:228800,
     image:"images/products/sensor-220.png",
     brand:"skp"
 },
@@ -2010,7 +2049,7 @@ window.products = {
     category:"اورینگ",
     title:"اورینگ سوزن انژکتور پژو 405",
     info:"مناسب پژو 405 قدیم",
-    price:225000,
+    price:228800,
     image:"images/products/sensor-221.png",
     brand:"skp"
 },
@@ -2019,7 +2058,7 @@ window.products = {
     category:"اورینگ",
     title:"اورینگ سوزن انژکتور پراید",
     info:"مناسب پراید",
-    price:225000,
+    price:228800,
     image:"images/products/sensor-222.png",
     brand:"skp"
 },
@@ -2028,7 +2067,7 @@ window.products = {
     category:"صافی",
     title:"صافی بنزین سر صاف",
     info:"مناسب پراید",
-    price:183000,
+    price:183800,
     image:"images/products/sensor-223.png",
     brand:"skp"
 },
@@ -2046,7 +2085,7 @@ window.products = {
     category:"صافی",
     title:"صافی بنزین فلزی",
     info:"مناسب پژو پراید تیبا 405",
-    price:218000,
+    price:218800,
     image:"images/products/sensor-225.png",
     brand:"skp"
 },
@@ -2055,7 +2094,7 @@ window.products = {
     category:"صافی",
     title:"صافی بنزین پلاستیکی405",
     info:"مناسب پژو پراید تیبا 405",
-    price:167000,
+    price:168800,
     image:"images/products/sensor-2250.png",
     brand:"skp"
 },
@@ -2064,7 +2103,7 @@ window.products = {
     category:"سنسور دریچه گاز",
     title:"سنسور دریچه گاز L90",
     info:"مناسب L90",
-    price:1563000,
+    price:1648800,
     image:"images/products/sensor-226.png",
     brand:"skp"
 },
@@ -2073,7 +2112,7 @@ window.products = {
     category:"سنسور دریچه گاز",
     title:"سنسور دریچه گاز ساژم جدید",
     info:"مناسب 405 پارس سمند",
-    price:1552000,
+    price:1598800,
     image:"images/products/sensor-227.png",
     brand:"skp"
 },
@@ -2082,7 +2121,7 @@ window.products = {
     category:"سنسور دریچه گاز",
     title:"سنسور دریچه گاز پلاستیکی 206",
     info:"مناسب 206",
-    price:1713000,
+    price:1748800,
     image:"images/products/sensor-228.png",
     brand:"skp"
 },
@@ -2091,7 +2130,7 @@ window.products = {
     category:"سنسور مپ",
     title:"سنسور تی مپ SSAT",
     info:"مناسب 405، سمند، پارس، پراید، تیبا، کوییک، ساینا و 206",
-    price:1667000,
+    price:1668800,
     image:"images/products/sensor-229.png",
     brand:"skp"
 },
@@ -2110,7 +2149,7 @@ window.products = {
     category:"سنسور مپ",
     title:"سنسور تی مپ L90",
     info:"مناسب L90",
-    price:1667000,
+    price:1668800,
     image:"images/products/sensor-232.png",
     brand:"skp"
 },
@@ -2119,7 +2158,7 @@ window.products = {
     category:"سنسور دور موتور",
     title:"سنسور دور موتور L90 قدیم",
     info:"مناسب L90",
-    price:942000,
+    price:998800,
     image:"images/products/sensor-233.png",
     brand:"skp"
 },
@@ -2128,7 +2167,7 @@ window.products = {
     category:"سنسور دور موتور",
     title:"سنسور دور موتور L90 و مگان جدید",
     info:"مناسب L90 و مگان",
-    price:942000,
+    price:998800,
     image:"images/products/sensor-234.png",
     brand:"skp"
 },
@@ -2137,7 +2176,7 @@ window.products = {
     category:"سنسور دور موتور",
     title:"سنسور دور موتور کوییک اتومات",
     info:"مناسب کوییک",
-    price:885000,
+    price:997800,
     image:"images/products/sensor-235.png",
     brand:"skp"
 },
@@ -2146,7 +2185,7 @@ window.products = {
     category:"سنسور دور موتور",
     title:"سنسور دور موتور رانا بدون براکت",
     info:"مناسب رانا",
-    price:977000,
+    price:1028800,
     image:"images/products/sensor-236.png",
     brand:"skp"
 },
@@ -2155,7 +2194,7 @@ window.products = {
     category:"سنسور دور موتور",
     title:"سنسور دور موتور شاهین",
     info:"مناسب شاهین",
-    price:850000,
+    price:938800,
     image:"images/products/sensor-237.png",
     brand:"skp"
 },
@@ -2164,7 +2203,7 @@ window.products = {
     category:"سنسور دور موتور",
     title:"سنسور دور موتور نیسان",
     info:"مناسب نیسان",
-    price:1138000,
+    price:1,
     image:"images/products/sensor-2370.png",
     brand:"skp"
 },
@@ -2173,7 +2212,7 @@ window.products = {
     category:"سنسور میل سوپاپ",
     title:"سنسور میل سوپاپ پراید ساژم",
     info:"مناسب پراید ساژم",
-    price:1322000,
+    price:1328800,
     image:"images/products/sensor-238.png",
     brand:"skp"
 },
@@ -2182,7 +2221,7 @@ window.products = {
     category:"سنسور میل سوپاپ",
     title:"سنسور میل سوپاپ روآ",
     info:"مناسب روآ",
-    price:1322000,
+    price:1328800,
     image:"images/products/sensor-239.png",
     brand:"skp"
 },
@@ -2191,7 +2230,7 @@ window.products = {
     category:"سنسور میل سوپاپ",
     title:"سنسور میل سوپاپ EF7",
     info:"مناسب EF7",
-    price:1437000,
+    price:1438800,
     image:"images/products/sensor-240.png",
     brand:"skp"
 },
@@ -2200,7 +2239,7 @@ window.products = {
     category:"سنسور میل سوپاپ",
     title:"سنسور میل سوپاپ نیسان",
     info:"مناسب نیسان",
-    price:1345000,
+    price:1,
     image:"images/products/sensor-2400.png",
     brand:"skp"
 },
@@ -2209,7 +2248,7 @@ window.products = {
     category:"سنسور کیلومتر",
     title:"سنسور کیلومتر L90",
     info:"مناسب L90",
-    price:868800,
+    price:1138800,
     image:"images/products/sensor-241.png",
     brand:"skp"
 },
@@ -2219,7 +2258,7 @@ window.products = {
     category:"سنسور دمای اب",
     title:"سنسور دمای آب شاهین",
     info:"مناسب شاهین",
-    price:367000,
+    price:368800,
     image:"images/products/sensor-243.png",
     brand:"skp"
 },
@@ -2228,7 +2267,7 @@ window.products = {
     category:"سنسور دمای اب",
     title:"سنسور دمای آب سه فیش پژو 206 آبی",
     info:"مناسب پژو 206",
-    price:367000,
+    price:518800,
     image:"images/products/sensor-244.png",
     brand:"skp"
 },
@@ -2237,7 +2276,7 @@ window.products = {
     category:"سنسور دمای اب",
     title:"سنسور دمای آب L90",
     info:"مناسب L90",
-    price:563000,
+    price:568800,
     image:"images/products/sensor-245.png",
     brand:"skp"
 },
@@ -2246,7 +2285,7 @@ window.products = {
     category:"سنسور دمای اب",
     title:"سنسور دمای آب دو فیش سبز دنا",
     info:"مناسب دنا",
-    price:367000,
+    price:385800,
     image:"images/products/sensor-246.png",
     brand:"skp"
 },
@@ -2255,7 +2294,7 @@ window.products = {
     category:"فشنگی",
     title:"فشنگی اتومات پراید",
     info:"مناسب پراید",
-    price:478800,
+    price:539800,
     image:"images/products/sensor-247.png",
     brand:"skp"
 },
@@ -2264,7 +2303,7 @@ window.products = {
     category:"سنسور ضربه",
     title:"سنسور ضربه (ناک) پژو 405 با سیم",
     info:"مناسب پژو 405",
-    price:1322000,
+    price:1418800,
     image:"images/products/sensor-248.png",
     brand:"skp"
 },
@@ -2273,7 +2312,7 @@ window.products = {
     category:"سنسور ضربه",
     title:"سنسور ضربه (ناک) پراید و پژو 206",
     info:"مناسب پراید و پژو 206",
-    price:1253000,
+    price:1298800,
     image:"images/products/sensor-249.png",
     brand:"skp"
 },
@@ -2282,7 +2321,7 @@ window.products = {
     category:"سنسور ضربه",
     title:"سنسور ضربه (ناک) پژو XU7",
     info:"مناسب پژو XU7",
-    price:1253000,
+    price:1298800,
     image:"images/products/sensor-250.png",
     brand:"skp"
 },
@@ -2291,7 +2330,7 @@ window.products = {
     category:"سنسور ضربه",
     title:"سنسور ضربه (ناک) EF7",
     info:"مناسب EF7",
-    price:1253000,
+    price:1298800,
     image:"images/products/sensor-251.png",
     brand:"skp"
 },
@@ -2300,7 +2339,7 @@ window.products = {
     category:"شیربرقی کنیستر",
     title:"شیر برقی کنستر EF7",
     info:"مناسب EF7",
-    price:1207000,
+    price:1328800,
     image:"images/products/sensor-252.png",
     brand:"skp"
 },
@@ -2310,7 +2349,7 @@ window.products = {
     category:"درجه باک",
     title:"درجه باک پژو",
     info:"مناسب پژو",
-    price:724000,
+    price:798800,
     image:"images/products/sensor-254.png",
     brand:"skp"
 },
@@ -2319,7 +2358,7 @@ window.products = {
     category:"درجه باک",
     title:"درجه باک تیبا راست",
     info:"مناسب تیبا",
-    price:724000,
+    price:798800,
     image:"images/products/sensor-255.png",
     brand:"skp"
 },
@@ -2328,7 +2367,7 @@ window.products = {
     category:"درجه باک",
     title:"درجه باک تیبا چپ",
     info:"مناسب تیبا",
-    price:724000,
+    price:798800,
     image:"images/products/sensor-256.png",
     brand:"skp"
 },
@@ -2337,7 +2376,7 @@ window.products = {
     category:"درجه باک",
     title:"درجه باک پراید",
     info:"مناسب پراید",
-    price:724000,
+    price:798800,
     image:"images/products/sensor-257.png",
     brand:"skp"
 },
@@ -2355,7 +2394,7 @@ window.products = {
     category:"کویل",
     title:"کویل تیپ 5 MYU",
     info:"مناسب پژو 206 تیپ 5",
-    price:8843000,
+    price:9248800,
     image:"images/products/sensor-259.png",
     brand:"skp"
 },
@@ -2364,7 +2403,7 @@ window.products = {
     category:"کویل",
     title:"کویل پراید بوش",
     info:"مناسب پراید",
-    price:3438000,
+    price:4018800,
     image:"images/products/sensor-260.png",
     brand:"skp"
 },
@@ -2373,7 +2412,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"وایر شمع شاهین",
     info:"مناسب شاهین",
-    price:1207000,
+    price:1828800,
     image:"images/products/sensor-261.png",
     brand:"skp"
 },
@@ -2382,7 +2421,7 @@ window.products = {
     category:"سنسور اکسیژن",
     title:"سنسور اکسیژن ساژم بوش",
     info:"مناسب 405، سمند، پارس، 205 و پراید",
-    price:4542000,
+    price:4548800,
     image:"images/products/sensor-262.png",
     brand:"skp"
 },
@@ -2391,7 +2430,7 @@ window.products = {
     category:"سنسور اکسیژن",
     title:"سنسور اکسیژن 405 SSAT",
     info:"مناسب 405 پارس سمند",
-    price:4542000,
+    price:4548800,
     image:"images/products/sensor-264.png",
     brand:"skp"
 },
@@ -2400,7 +2439,7 @@ window.products = {
     category:"سنسور اکسیژن",
     title:"سنسور اکسیژن پراید SSAT",
     info:"مناسب پراید",
-    price:4542000,
+    price:4548800,
     image:"images/products/sensor-265.png",
     brand:"skp"
 },
@@ -2409,7 +2448,7 @@ window.products = {
     category:"رگلاتور",
     title:"رگلاتور فشار سوخت لوله دار",
     info:"مناسب",
-    price:1023000,
+    price:1138800,
     image:"images/products/sensor-266.png",
     brand:"skp"
 },
@@ -2418,7 +2457,7 @@ window.products = {
     category:"رگلاتور",
     title:"رگلاتور فشار سوخت بدون لوله",
     info:"مناسب",
-    price:1023000,
+    price:1138800,
     image:"images/products/sensor-267.png",
     brand:"skp"
 },
@@ -2427,7 +2466,7 @@ window.products = {
     category:"سوزن انژکتور",
     title:"سوزن انژکتور چهار سوراخ ایسیو بوش",
     info:"مناسب 206 و 207 تیپ 5، پارس، زانتیا و سمند EF7",
-    price:1786800,
+    price:2588800,
     image:"images/products/sensor-268.png",
     brand:"skp"
 },
@@ -2436,7 +2475,7 @@ window.products = {
     category:"سوزن انژکتور",
     title:"سوزن انژکتور سبز سه سوراخ",
     info:"مناسب 206 تیپ 2 و 3 با ایسیو J34",
-    price:1786800,
+    price:2588800,
     image:"images/products/sensor-269.png",
     brand:"skp"
 },
@@ -2446,7 +2485,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"وایر برنجی کاربراتوری پراید تقویتی",
     info:"مناسب پراید",
-    price:1317000,
+    price:1888800,
     image:"images/products/sensor-271.png",
     brand:"skp"
 },
@@ -2455,7 +2494,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"وایر برنجی پیکان-آریسان روآ تقویتی",
     info:"مناسب پیکان، آریسان و روآ",
-    price:1172000,
+    price:1482800,
     image:"images/products/sensor-272.png",
     brand:"skp"
 },
@@ -2464,7 +2503,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"وایر شمع شاهین تقویتی",
     info:"مناسب شاهین",
-    price:1294000,
+    price:1668800,
     image:"images/products/sensor-273.png",
     brand:"skp"
 },
@@ -2473,7 +2512,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"بوت وایر EF7 تقویتی",
     info:"مناسب EF7",
-    price:574000,
+    price:718800,
     image:"images/products/sensor-274.png",
     brand:"skp"
 },
@@ -2482,7 +2521,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"بوت وایر EF7 کروز تقویتی",
     info:"مناسب EF7",
-    price:574000,
+    price:738800,
     image:"images/products/sensor-275.png",
     brand:"skp"
 },
@@ -2491,7 +2530,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"بوت وایر رانا فنر بلند تقویتی",
     info:"مناسب رانا",
-    price:574000,
+    price:718800,
     image:"images/products/sensor-276.png",
     brand:"skp"
 },
@@ -2500,7 +2539,7 @@ window.products = {
     category:"وایر شمع و بوت وایر",
     title:"بوت وایر رانا فنر کوتاه تقویتی",
     info:"مناسب رانا",
-    price:574000,
+    price:708800,
     image:"images/products/sensor-277.png",
     brand:"skp"
 },
@@ -2509,7 +2548,7 @@ window.products = {
     category:"کلید",
     title:"کلید سه کاره کولر پژو 405، سمند و پرشیا",
     info:"مناسب پژو 405، سمند و پرشیا",
-    price:1437000,
+    price:1488800,
     image:"images/products/sensor-278.png",
     brand:"skp"
 },
@@ -2518,7 +2557,7 @@ window.products = {
     category:"کلید",
     title:"کلید سه کاره کولر 206 برنجی",
     info:"مناسب پژو 206",
-    price:3323000,
+    price:3668800,
     image:"images/products/sensor-279.png",
     brand:"skp"
 },
@@ -2538,7 +2577,7 @@ window.products = {
     category:"رله",
     title:"مقاومت فن پراید طرح سرامیکی",
     info:"مناسب پراید",
-    price:305000,
+    price:308800,
     image:"images/products/sensor-284.png",
     brand:"skp"
 },
@@ -2556,7 +2595,7 @@ window.products = {
     category:"یونیت",
     title:"یونیت شیشه بالابر پژو سمند",
     info:"مناسب پژو و سمند",
-    price:517000,
+    price:748800,
     image:"images/products/sensor-286.png",
     brand:"skp"
 },
@@ -2565,7 +2604,7 @@ window.products = {
     category:"رله",
     title:"رله فن پراید انژکتور شفاف",
     info:"مناسب پراید انژکتور",
-    price:390000,
+    price:438800,
     image:"images/products/sensor-287.png",
     brand:"skp"
 },
@@ -2583,7 +2622,7 @@ window.products = {
     category:"فشار روغن",
     title:"سوییچ فشار L90",
     info:"مناسب L90",
-    price:379000,
+    price:379800,
     image:"images/products/sensor-289.png",
     brand:"skp"
 },
@@ -2592,39 +2631,8 @@ window.products = {
     category:"اورینگ",
     title:"اورینگ سوزن انژکتور پژو زیمنس",
     info:"مناسب پژو 405، پژو پارس و سمند با سیستم زیمنس",
-    price:225000,
+    price:228800,
     image:"images/products/sensor-290.png",
-    brand:"skp"
-},
-
-
-{
-    code:"120960045",
-    category:"کویل",
-    title:"کویل نیسان",
-    info:"مناسب نیسان",
-    price:3438000,
-    image:"images/products/sensor-294.png",
-    brand:"skp"
-},
-{
-    code:"120960046",
-    category:"کویل",
-    title:"کویل نیسان زیمنس",
-    info:"مناسب نیسان",
-    price:3438000,
-    image:"images/products/sensor-295.png",
-    brand:"skp"
-},
-
-
-{
-    code:"110990120",
-    category:"سنسور دمای اب",
-    title:"سنسور دمای آب نیسان انژکتور",
-    info:"مناسب نیسان انژکتور",
-    price:252000,
-    image:"images/products/sensor-300.png",
     brand:"skp"
 },
 {
@@ -2641,7 +2649,7 @@ window.products = {
     category: "رله",
     title: "میکرو رله پنج پایه زرد",
     info: "",
-    price: 356000,
+    price: 408800,
     image: "images/products/sensor-302.png",
     brand: "skp"
 },
@@ -2650,7 +2658,7 @@ window.products = {
     category: "رله",
     title: "رله سه قلو شفاف",
     info: "",
-    price: 988000,
+    price: 1088800,
     image: "images/products/sensor-303.png",
     brand: "skp"
 },
@@ -2659,7 +2667,7 @@ window.products = {
     category: "رله",
     title: " رله فلاشر نیسان ابی",
     info: "مناسب نیسان",
-    price: 317000,
+    price: 458800,
     image: "images/products/sensor-304.png",
     brand: "skp"
 },
@@ -2713,7 +2721,7 @@ window.products = {
     category: "سنسور تی مپ",
     title: "سنسور تی مپ ریل گازEF7بوش",
     info: "1897000",
-    price: 1,
+    price: 1898800,
     image: "images/products/sensor-310.png",
     brand: "skp"
 },
@@ -2722,7 +2730,7 @@ window.products = {
     category: "سنسور تی مپ",
     title: "سنسور تی مپ دناتوربو",
     info: "",
-    price: 1713000,
+    price: 1718800,
     image: "images/products/sensor-311.png",
     brand: "skp"
 },
@@ -2731,7 +2739,7 @@ window.products = {
     category: "وایر شمع و بوت وایر",
     title: "206 تیپ5 تقویتی بوت وایر",
     info: "",
-    price: 563000,
+    price: 588800,
     image: "images/products/sensor-312.png",
     brand: "skp"
 },
@@ -2740,7 +2748,7 @@ window.products = {
     category: "سوزن انژکتور",
     title: " سوزن انژکتور زیمنس سه سوراخ",
     info: "پراید و روآ",
-    price: 2403000,
+    price: 2588800,
     image: "images/products/sensor-313.png",
     brand: "skp"
 },
@@ -2749,7 +2757,7 @@ window.products = {
     category: "سوزن انژکتور",
     title: "سوزن انژکتور ساژم سوکت بیضی تک سوراخ",
     info: "پراید",
-    price: 2403000,
+    price: 2588800,
     image: "images/products/sensor-314.png",
     brand: "skp"
 },
@@ -2758,7 +2766,7 @@ window.products = {
     category: "سوزن انژکتور",
     title: "سوزن انژکتور نیسان و شوکا چهار سوراخ با ایسیو بوش",
     info: "",
-    price: 2403000,
+    price: 228800,
     image: "images/products/sensor-315.png",
     brand: "skp"
 },
@@ -2901,7 +2909,7 @@ shayan:[
     category:"شایان",
     title:"کیت کلاچ 206 تیپ 5",
     info:"مناسب پژو 206 تیپ 5",
-    price:8769600,
+    price:10637000,
     image:"images/products/shayan-1.png",
     brand:"shayan"
 },
@@ -2910,7 +2918,7 @@ shayan:[
     category:"شایان پلاس",
     title:"کیت کلاچ 206 پلاس",
     info:"مناسب پژو 206",
-    price:9253440,
+    price:11231000,
     image:"images/products/shayan-2.png",
     brand:"shayan"
 },
@@ -2919,7 +2927,7 @@ shayan:[
     category:"شایان",
     title:"کیت کلاچ رانا R2 (مدل 92 الی 96)",
     info:"مناسب رانا R2 مدل 92 الی 96",
-    price:8588160,
+    price:10417000,
     image:"images/products/shayan-3.png",
     brand:"shayan"
 },
@@ -2928,34 +2936,34 @@ shayan:[
     category:"شایان",
     title:"کیت کلاچ رانا RC (مدل 96 به بالا)",
     info:"مناسب رانا RC مدل 96 به بالا",
-    price:8370432,
+    price:10153000,
     image:"images/products/shayan-4.png",
     brand:"shayan"
 },
 {
     code:"",
     category:"شایان",
-    title:"کیت کلاچ پژو 405 معمولی ",
+    title:"کیت کلاچ پژو 405 پری دمپر",
     info:"مناسب پژو 405",
-    price:7326144,
+    price:10626000,
     image:"images/products/shayan-5.png",
     brand:"shayan"
 },
 {
     code:"",
     category:"شایان",
-    title:"کیت کلاچ پژو 405 معمولی دمپر ارگدی پلاس",
+    title:"کیت کلاچ پژو 405 معمولی دمپر ارگزدی پلاس",
     info:"مناسب پژو 405",
-    price:8763552,
+    price:10626000,
     image:"images/products/shayan-6.png",
     brand:"shayan"
 },
 {
     code:"",
     category:"شایان",
-    title:"کیت کلاچ پژو 405 برون دمپر طرح ایتالیا",
+    title:"کیت کلاچ پژو 405 پری دمپر طرح امگا",
     info:"مناسب پژو 405",
-    price:7660800,
+    price:9295000,
     image:"images/products/shayan-7.png",
     brand:"shayan"
 },
@@ -2964,7 +2972,7 @@ shayan:[
     category:"شایان",
     title:"کیت کلاچ پژو 405 طرح VD",
     info:"مناسب پژو 405",
-    price:8988000,
+    price:10900000,
     image:"images/products/shayan-8.png",
     brand:"shayan"
 },
@@ -2973,16 +2981,16 @@ shayan:[
     category:"شایان",
     title:"کیت کلاچ تارا",
     info:"مناسب تارا",
-    price:8995350,
+    price:10920000,
     image:"images/products/shayan-9.png",
     brand:"shayan"
 },
 {
     code:"",
     category:"شایان",
-    title:"کیت کلاچ رانا",
-    info:"مناسب رانا",
-    price:7418880,
+    title:"کیت کلاچ روآ",
+    info:"مناسب روآ",
+    price:9000000,
     image:"images/products/shayan-10.png",
     brand:"shayan"
 },
@@ -2991,7 +2999,7 @@ shayan:[
     category:"شایان",
     title:"کیت کلاچ پیکان",
     info:"مناسب پیکان",
-    price:8114400,
+    price:9850000,
     image:"images/products/shayan-11.png",
     brand:"shayan"
 },
@@ -3000,7 +3008,7 @@ shayan:[
     category:"شایان",
     title:"کیت کلاچ پراید طرح سوکو",
     info:"مناسب پراید",
-    price:6148800,
+    price:7470000,
     image:"images/products/shayan-12.png",
     brand:"shayan"
 },
@@ -3009,7 +3017,7 @@ shayan:[
     category:"شایان",
     title:"کیت کلاچ پراید X100",
     info:"مناسب پراید X100",
-    price:5681088,
+    price:6930000,
     image:"images/products/shayan-13.png",
     brand:"shayan"
 },
@@ -3018,7 +3026,7 @@ shayan:[
     category:"شایان",
     title:"کیت کلاچ پراید سوکو پلاس",
     info:"مناسب پراید",
-    price:6723360,
+    price:8170000,
     image:"images/products/shayan-14.png",
     brand:"shayan"
 },
@@ -3027,7 +3035,7 @@ shayan:[
     category:"شایان",
     title:"کیت کلاچ تیبا 200",
     info:"مناسب تیبا 200",
-    price:7721280,
+    price:9350000,
     image:"images/products/shayan-15.png",
     brand:"shayan"
 },
@@ -3036,7 +3044,7 @@ shayan:[
     category:"شایان پلاس",
     title:"کیت کلاچ تیبا 200 پلاس",
     info:"مناسب تیبا 200",
-    price:8721376,
+    price:10600000,
     image:"images/products/shayan-16.png",
     brand:"shayan"
 },
@@ -3045,7 +3053,7 @@ shayan:[
     category:"شایان پلاس",
     title:"کیت کلاچ تیبا 215 بهینه",
     info:"مناسب تیبا 215",
-    price:8207136,
+    price:10000000,
     image:"images/products/shayan-17.png",
     brand:"shayan"
 },
@@ -3054,7 +3062,7 @@ shayan:[
     category:"شایان",
     title:"کیت کلاچ تیبا 215 بهینه (جایگزین تیبا 215 صفحه بزرگ)",
     info:"مناسب تیبا 215",
-    price:8856225,
+    price:10700000,
     image:"images/products/shayan-18.png",
     brand:"shayan"
 },
@@ -3063,7 +3071,7 @@ shayan:[
     category:"شایان پلاس",
     title:"کیت کلاچ تیبا 215 صفحه اصل پلاس",
     info:"مناسب تیبا 215",
-    price:9922500,
+    price:12200000,
     image:"images/products/shayan-19.png",
     brand:"shayan"
 },
@@ -3072,7 +3080,7 @@ shayan:[
     category:"شایان پلاس",
     title:"کیت کلاچ تیبا 215 بهینه پلاس",
     info:"مناسب تیبا 215",
-    price:8860000,
+    price:10750000,
     image:"images/products/shayan-20.png",
     brand:"shayan"
 },
@@ -3081,7 +3089,7 @@ shayan:[
     category:"شایان",
     title:"کیت کلاچ ریو",
     info:"مناسب ریو",
-    price:7520000,
+    price:9130000,
     image:"images/products/shayan-21.png",
     brand:"shayan"
 },
@@ -3099,7 +3107,7 @@ shayan:[
     category:"شایان",
     title:"کیت کلاچ نیسان دور بزرگ",
     info:"مناسب نیسان",
-    price:12590000,
+    price:15300000,
     image:"images/products/shayan-23.png",
     brand:"shayan"
 },
@@ -3108,7 +3116,7 @@ shayan:[
     category:"شایان",
     title:"کیت کلاچ لیفان X50",
     info:"مناسب لیفان X50",
-    price:9100000,
+    price:11000000,
     image:"images/products/shayan-24.png",
     brand:"shayan"
 },
@@ -3117,7 +3125,7 @@ shayan:[
     category:"شایان",
     title:"کیت کلاچ لیفان X60",
     info:"مناسب لیفان X60",
-    price:10500000,
+    price:12700000,
     image:"images/products/shayan-25.png",
     brand:"shayan"
 },
@@ -3126,16 +3134,16 @@ shayan:[
     category:"شایان",
     title:"کیت کلاچ لیفان X60 (با بلبرینگ هیدرولیک)",
     info:"مناسب لیفان X60",
-    price:17260000,
+    price:20900000,
     image:"images/products/shayan-26.png",
     brand:"shayan"
 },
 {
     code:"",
     category:"شایان",
-    title:"کیت کلاچ شایان",
-    info:"مناسب شایان",
-    price:9930000,
+    title:"کیت کلاچ شاهین",
+    info:"مناسب شاهین",
+    price:12000000,
     image:"images/products/shayan-27.png",
     brand:"shayan"
 },
@@ -3144,7 +3152,7 @@ shayan:[
     category:"شایان",
     title:"کیت کلاچ L90",
     info:"مناسب L90",
-    price:8762500,
+    price:10600000,
     image:"images/products/shayan-28.png",
     brand:"shayan"
 },
@@ -3153,7 +3161,7 @@ shayan:[
     category:"شایان پلاس",
     title:"کیت کلاچ XU پلاس",
     info:"مناسب XU",
-    price:9522200,
+    price:11550000,
     image:"images/products/shayan-29.png",
     brand:"shayan"
 },
@@ -3162,7 +3170,7 @@ shayan:[
     category:"صفحه کلاچ",
     title:"صفحه کلاچ تکی 405",
     info:"مناسب پژو 405",
-    price:3900000,
+    price:4730000,
     image:"images/products/shayan-30.png",
     brand:"shayan"
 },
@@ -3171,7 +3179,7 @@ shayan:[
     category:"صفحه کلاچ",
     title:"صفحه کلاچ تکی پیکان",
     info:"مناسب پیکان",
-    price:4057200,
+    price:4950000,
     image:"images/products/shayan-31.png",
     brand:"shayan"
 },
@@ -3180,7 +3188,7 @@ shayan:[
     category:"صفحه کلاچ",
     title:"صفحه کلاچ تکی پراید X100",
     info:"مناسب پراید X100",
-    price:2765000,
+    price:3355000,
     image:"images/products/shayan-32.png",
     brand:"shayan"
 },
@@ -3189,7 +3197,7 @@ shayan:[
     category:"صفحه کلاچ",
     title:"صفحه کلاچ تکی تیبا 200 و بهینه",
     info:"مناسب تیبا 200 و بهینه",
-    price:3900000,
+    price:4730000,
     image:"images/products/shayan-33.png",
     brand:"shayan"
 },
@@ -3198,7 +3206,7 @@ shayan:[
     category:"صفحه کلاچ",
     title:"صفحه کلاچ تکی تیبا 215 بزرگ",
     info:"مناسب تیبا 215",
-    price:4200000,
+    price:5200000,
     image:"images/products/shayan-34.png",
     brand:"shayan"
 },
@@ -3207,7 +3215,7 @@ shayan:[
     category:"صفحه کلاچ",
     title:"صفحه کلاچ تکی 206 تیپ 5",
     info:"مناسب پژو 206 تیپ 5",
-    price:3900000,
+    price:4730000,
     image:"images/products/shayan-35.png",
     brand:"shayan"
 },
@@ -3216,7 +3224,7 @@ shayan:[
     category:"صفحه کلاچ",
     title:"صفحه کلاچ تکی XUP",
     info:"مناسب XUP",
-    price:3300000,
+    price:5170000,
     image:"images/products/shayan-36.png",
     brand:"shayan"
 },
@@ -3225,7 +3233,7 @@ shayan:[
     category:"آلستر",
     title:"کیت کلاچ 405 پری دمپر",
     info:"مناسب پژو 405",
-    price:8300000,
+    price:10100000,
     image:"images/products/alester-1.png",
     brand:"shayan"
 },
@@ -3234,7 +3242,7 @@ shayan:[
     category:"آلستر",
     title:"کیت کلاچ پراید",
     info:"مناسب پراید",
-    price:6350000,
+    price:7760000,
     image:"images/products/alester-2.png",
     brand:"shayan"
 },
@@ -3243,7 +3251,7 @@ shayan:[
     category:"آلستر",
     title:"کیت کلاچ 206",
     info:"مناسب پژو 206",
-    price:9300000,
+    price:11330000,
     image:"images/products/alester-3.png",
     brand:"shayan"
 },
@@ -3252,7 +3260,7 @@ shayan:[
     category:"آلستر",
     title:"کیت کلاچ پیکان",
     info:"مناسب پیکان",
-    price:9020000,
+    price:10950000,
     image:"images/products/alester-4.png",
     brand:"shayan"
 },
@@ -3261,7 +3269,7 @@ shayan:[
     category:"آلستر",
     title:"کیت کلاچ تیبا 200",
     info:"مناسب تیبا 200",
-    price:8300000,
+    price:10100000,
     image:"images/products/alester-5.png",
     brand:"shayan"
 },
@@ -3270,7 +3278,7 @@ shayan:[
     category:"آلستر",
     title:"کیت کلاچ تیبا بهینه",
     info:"مناسب تیبا بهینه",
-    price:9300000,
+    price:11330000,
     image:"images/products/alester-6.png",
     brand:"shayan"
 },
@@ -3279,7 +3287,7 @@ shayan:[
     category:"آلستر",
     title:"کیت کلاچ تیبا 215 صفحه بزرگ",
     info:"مناسب تیبا 215",
-    price:9830000,
+    price:12000000,
     image:"images/products/alester-7.png",
     brand:"shayan"
 },
@@ -3297,7 +3305,7 @@ shayan:[
     category:"آلستر",
     title:"کیت کلاچ نیسان دور بزرگ",
     info:"مناسب نیسان",
-    price:13200000,
+    price:16000000,
     image:"images/products/alester-9.png",
     brand:"shayan"
 },
@@ -3306,7 +3314,7 @@ shayan:[
     category:"آلستر",
     title:"کیت کلاچ لیفان X50",
     info:"مناسب لیفان X50",
-    price:9510000,
+    price:11550000,
     image:"images/products/alester-10.png",
     brand:"shayan"
 },
@@ -3315,7 +3323,7 @@ shayan:[
     category:"آلستر",
     title:"کیت کلاچ لیفان X60",
     info:"مناسب لیفان X60",
-    price:10790000,
+    price:13100000,
     image:"images/products/alester-11.png",
     brand:"shayan"
 },
@@ -3324,7 +3332,7 @@ shayan:[
     category:"آلستر",
     title:"کیت کلاچ XU پلاس (EF7)",
     info:"مناسب XU پلاس EF7",
-    price:10000000,
+    price:12100000,
     image:"images/products/alester-12.png",
     brand:"shayan"
 },
@@ -3333,7 +3341,7 @@ shayan:[
     category:"آلستر",
     title:"دیسک و صفحه کلاچ لیفان X60 مدل 94 به بالا دنده آرژانتینی",
     info:"مناسب لیفان X60 مدل 94 به بالا",
-    price:10300000,
+    price:12600000,
     image:"images/products/alester-13.png",
     brand:"shayan"
 },
@@ -3342,7 +3350,7 @@ shayan:[
     category:"آلستر",
     title:"کیت کلاچ ولکس C30",
     info:"مناسب ولکس C30",
-    price:10800000,
+    price:13100000,
     image:"images/products/alester-14.png",
     brand:"shayan"
 },
@@ -3351,7 +3359,7 @@ shayan:[
     category:"آلستر",
     title:"کیت کلاچ شایان",
     info:"مناسب شایان",
-    price:10300000,
+    price:12500000,
     image:"images/products/alester-15.png",
     brand:"shayan"
 },
@@ -3360,7 +3368,7 @@ shayan:[
     category:"آلستر",
     title:"کیت کلاچ تارا",
     info:"مناسب تارا",
-    price:9100000,
+    price:11000000,
     image:"images/products/alester-16.png",
     brand:"shayan"
 },
